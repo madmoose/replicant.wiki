@@ -1,3 +1,5 @@
+These are the sound effects files listed in GAMEINFO.DAT:
+
       0: CROSLOCK.AUD
       1: STEAM1.AUD
       2: SPINNY1.AUD
