@@ -1,6 +1,6 @@
 # MIX containers
 
-Blade Runner stores most resource files inside .MIX files. The MIX format is used in several Westwood games. MIX files consist of a header, a directory, and a data section, in that order. All uint16_t and uint32_t are stored little endian.
+Blade Runner stores most resource files inside .MIX files. Variants of the MIX format is used in several Westwood games. MIX files consist of a header, a directory, and a data section, in that order. All uint16_t and uint32_t are stored little endian.
 
 ## Header
 
