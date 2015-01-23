@@ -37,7 +37,7 @@ uint32_t mix_id_for_name(const char *name)
 	assert(strlen(name) <= 12);
 
 	// Convert to upper case
-	for (int i = 0; strlen(name); ++i)
+	for (int i = 0; i != strlen(name); ++i)
 		buffer[i] = (char)toupper(name[i]);
 
 	uint32_t id = 0;
